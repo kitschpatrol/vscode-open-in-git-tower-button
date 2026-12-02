@@ -5,11 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.10] - 2026-12-02
 
 ### Changed
 
 - **Breaking:** Drop Node.js 19, 21, 23, and 25 from the declared Node.js engine range.
+
+### Documentation
+
+- Update the README’s contribution guidance and document how `chagent` maintains the changelog.
 
 ### Maintenance
 
@@ -18,6 +24,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Replace the preparation hook and `skills` CLI with pnpm-managed skill installation, and allow deep cleanup to remove local agent configuration.
 - Change automated dependency-update pull requests from weekly to monthly.
 - Exclude loopback URLs from automated link checks and permit checks with no matching links.
+- Add `chagent` 0.9 to update the changelog during `pnpm release` and upgrade the GitHub release-notes action to v3.
+- Update contributor tooling to shared-config 8.15, VSCE 4.1.1, and pnpm 12.25.1, and use shared defaults for the changelog lint exclusions and Knip’s `chagent` exemption.
+- Refresh the pinned pnpm setup, repository metadata, and dependency-update actions, and update the GitHub release publishing action to v3.0.5.
+- Set an explicit title for automated dependency-update pull requests.
+- Remove the obsolete `unrs-resolver` build approval and exempt `chagent` 0.9.0 from pnpm’s release-age check.
 
 ## [1.0.9] - 2026-10-06
 
@@ -135,7 +146,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Set up TypeScript builds, linting and formatting, VSIX packaging, and GitHub release and metadata workflows.
 
-[Unreleased]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/compare/v1.0.9...HEAD
 [0.0.1]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/releases/tag/v0.0.1
 [0.0.2]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/compare/v0.0.1...v0.0.2
 [1.0.0]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/compare/v0.0.2...v1.0.0
@@ -148,3 +158,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.7]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/compare/v1.0.6...v1.0.7
 [1.0.8]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/compare/v1.0.7...v1.0.8
 [1.0.9]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/compare/v1.0.8...v1.0.9
+[1.0.10]: https://github.com/kitschpatrol/vscode-open-in-git-tower-button/compare/v1.0.9...v1.0.10
